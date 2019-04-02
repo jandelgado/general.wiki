@@ -16,6 +16,6 @@ The camera seems to implement the cgi-http-interface described here:
 To move he camera use for example the following commands:
 * move-left: `curl http://admin:admin@<ip>/web/cgi-bin/hi3510/ptzctrl.cgi?-step=0&-act=left` 
 * move-up: `curl http://admin:admin@<ip>/web/cgi-bin/hi3510/ptzctrl.cgi?-step=0&-act=up` 
-* stop movement: `curl http://admin:admin@<ip>/web/cgi-bin/hi3510/ptzctrl.cgi?-step=0&-act=stop
+* stop movement: `curl http://admin:admin@<ip>/web/cgi-bin/hi3510/ptzctrl.cgi?-step=0&-act=stop`
 * etc. (use left, right, up, down, home, stop).
  
